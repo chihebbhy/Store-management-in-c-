@@ -1,0 +1,2 @@
+2|kabbout|clothes|40.000000|11
+1|sabbat|clothes|90.000000|1
